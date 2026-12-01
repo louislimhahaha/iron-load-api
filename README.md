@@ -12,3 +12,7 @@ Zero-dependency Node.js REST service for tracking strength-training tonnage, Epl
 ```bash
 npm test
 ```
+
+## 1RM Formula
+Uses the Epley approximation: `1RM = weight * (1 + reps / 30)`.
+
